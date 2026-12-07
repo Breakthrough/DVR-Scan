@@ -8,21 +8,26 @@ type: Bug
 **Bug/Issue Description:**
 A clear and concise description of what the bug or issue is - in other words, what the *unexpected* behavior or output is.
 
+**Run Mode:**
+[GUI or CLI]
+
 **Required Information:**
 
-Provide a full copy of the command line options you are using, and add `--verbosity debug`, for example:
+For CLI issues, provide a full copy of the command line options you are using, for example:
 
 `dvr-scan -i some_video.mp4 -so -et 00:01:00.000 --verbosity debug`
 
-You may also specify a logfile with `--verbosity debug` and attach that.
+Debug logs are saved automatically. Please attach the most recent log file from the log folder. In the GUI, select **Help > Open Logs**. For the CLI, the default log folder is shown in the `--logfile` help output. You can also specify a particular file with `--logfile PATH`.
 
 **Expected Behavior:**
 A clear and concise description of what you *expected* to happen.
 
 **Computing Environment:**
+ - DVR-Scan Version: [shown in **Help > About** or with `dvr-scan --version`]
+ - Installation Method: [e.g. pip, standalone executable]
  - OS: [e.g. Windows, Linux (Distro: Ubuntu, Mint, Fedora, etc...), OSX]
- - Python Version: [e.g. 3.6 or 3.6.6]
- - OpenCV Version: [e.g. 3.4.1]
+ - Python Version (pip installations): [e.g. 3.12 or 3.12.6]
+ - OpenCV Version (if known): [e.g. 4.10.0]
 
 **Additional Information:**
 Add any other information you feel might be relevant to the bug/issue report but was not covered in one of the previous categories.
